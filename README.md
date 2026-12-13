@@ -9,7 +9,7 @@ My learning journey through the [LearnOpenGL](https://learnopengl.com/) book and
 - [x] **Getting started**
   - [x] Hello Window
   - [x] Hello Triangle
-  - [x] [Shaders](https://learnopengl.com/Getting-started/Shaders) *(starting point)*
+  - [x] [Shaders](https://learnopengl.com/Getting-started/Shaders) *(repository starting point)*
   - [ ] Textures
   - [ ] Transformations
   - [ ] Coordinate Systems
