@@ -44,9 +44,9 @@ int main() {
 	};
 
 	float vertices_triangle2[] = {
-		-0.5f, -0.5f, 0.0f, 1.0f, 0.0f, 1.0f,
-		 -0.1f, -0.5f, 0.0f, 1.0f, 1.0f, 0.0f,
-		 -0.3f,  0.5f, 0.0f, 0.0f, 1.0f, 1.0f
+		0.5f, -0.5f, 0.0f, 1.0f, 0.0f, 1.0f,
+		 0.1f, -0.5f, 0.0f, 1.0f, 1.0f, 0.0f,
+		 0.3f,  0.5f, 0.0f, 0.0f, 1.0f, 1.0f
 	};
 	float vertices[] = {
 		// first triangle
@@ -94,11 +94,13 @@ int main() {
 		float greenValue = (sin(timeValue) / 2.0f) + 0.5f;
 		float uniformValue[4] = { 0.0f, greenValue, 0.0f, 1.0f };
 		shader1.setFloat4("ourColor", uniformValue);
+		
 		glBindVertexArray(VAO[0]);
 		//glDrawElements(GL_TRIANGLES, sizeof(indices)/sizeof(unsigned int), GL_UNSIGNED_INT, 0);
 		glDrawArrays(GL_TRIANGLES, 0, sizeof(vertices_triangle1)/sizeof(float)/3);
 
 		shader2.use();
+		shader2.setFloat("xOffset", -0.5f);
 		glBindVertexArray(VAO[1]);
 		glDrawArrays(GL_TRIANGLES, 0, sizeof(vertices_triangle2) / sizeof(float) / 3);
 		glBindVertexArray(0);
