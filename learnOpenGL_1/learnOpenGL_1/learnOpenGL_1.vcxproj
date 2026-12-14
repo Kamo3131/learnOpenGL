@@ -154,8 +154,10 @@
   <ItemGroup>
     <None Include="fragment1.fs" />
     <None Include="fragment2.fs" />
+    <None Include="fragment3.fs" />
     <None Include="vertex.vs" />
     <None Include="vertex2.vs" />
+    <None Include="vertex3.vs" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -33,4 +33,7 @@ I configured environment as was written in first two chapters of the book (Creat
 
 Exercise3: bottom-left side of triangle (up-left side in case of my triangle) is black, because in base position of this vertex all values (x, y, z) are close, equal or below 0. Values below 0 translate to "no color" == black.
 <img src="notes/shaders_exercises.png" width="75%"/>
+<video controls width="320" height="240" autoplay loop>
+  <source src="notes/shaders_triangles_move.mp4" type="video/mp4">
+</video>
 *Visuals and shader experiments will be added as sections are completed.*
