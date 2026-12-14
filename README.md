@@ -30,4 +30,7 @@ I configured environment as was written in first two chapters of the book (Creat
 ![Two triangles: black](notes/shaders_triangles_color_uniform.png)
 ![Two triangles: dark green](notes/shaders_triangles_color_uniform_2.png)
 ![Two triangles: light green](notes/shaders_triangles_color_uniform_3.png)
+
+Exercise3: bottom-left side of triangle (up-left side in case of my triangle) is black, because in base position of this vertex all values (x, y, z) are close, equal or below 0. Values below 0 translate to "no color" == black.
+![Shaders, exercises screenshot](notes/shaders_exercises.png)
 *Visuals and shader experiments will be added as sections are completed.*
