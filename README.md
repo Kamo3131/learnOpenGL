@@ -61,4 +61,9 @@ I added second rectangle with opposite opacities.
 
 <img src="notes/textures_faces_2.jpg" width="75%" alt="Textures face mixing from 1 to 0" />
 
+### Transformations
+Rectangle on top is scaled over time; the one on bottom rotates over time.
+<img src="notes/transformations_exercises.jpg" width="75%" alt="Top rectangle big, bottom rectangle 90 rotated." >
+<img src="notes/transformations_exercises_2.jpg" width="75%" alt="Top rectangle small, bottom rectangle about 180 rotated.">
+
 *Visuals and shader experiments will be added as sections are completed.*
