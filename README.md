@@ -11,7 +11,7 @@ My learning journey through the [LearnOpenGL](https://learnopengl.com/) book and
   - [x] Hello Triangle
   - [x] [Shaders](https://learnopengl.com/Getting-started/Shaders) *(repository starting point)*
   - [x] Textures
-  - [ ] Transformations
+  - [x] Transformations
   - [ ] Coordinate Systems
   - [ ] Camera
   - [ ] Review
