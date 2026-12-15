@@ -43,5 +43,8 @@
     <None Include="fragment.fs">
       <Filter>Pliki zasobów</Filter>
     </None>
+    <None Include="fragment2.fs">
+      <Filter>Pliki zasobów</Filter>
+    </None>
   </ItemGroup>
 </Project>

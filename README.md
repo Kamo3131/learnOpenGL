@@ -57,4 +57,8 @@ There is also a gif presenting the proces from 0 to 1.
 
 <img src="notes/textures_face_mixing.gif" width="75%" alt="Textures face mixing from 0 to 1" />
 
+I added second rectangle with opposite opacities.
+
+<img src="notes/textures_faces_2.jpg" width="75%" alt="Textures face mixing from 1 to 0" />
+
 *Visuals and shader experiments will be added as sections are completed.*
